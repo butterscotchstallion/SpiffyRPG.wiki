@@ -129,7 +129,6 @@ You can battle the bot, and the bot will gain experience and items like a player
 
 # Development Notes
 - This project will use Semantic Versioning (http://semver.org/)
-- It is open source and available on Github: https://github.com/butterscotchstallion/limnoria-plugins/tree/master/SpiffyRPG
 - Battles and attacks are stored so that they can be replayed later!
 
 ## When a battle starts:
