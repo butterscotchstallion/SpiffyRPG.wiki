@@ -26,6 +26,7 @@ Each class has different strengths and weaknesses that affect HP, battle effects
 - 9 INT
 - 3 AGI
 - 5 LUC
+
 Weapons
 Merriam-Webster Dictionary
 Hate
@@ -62,7 +63,7 @@ Your total health points is determined by this formula. Your HP can also be augm
 `player_level * (STRENGTH + ENDURANCE)`
 
 ## Battles
-- !battle [irc nick] starts a battle and the battle continues until one of the players is dead. You are dead when your HP reaches zero
+- `!battle [irc nick]` starts a battle and the battle continues until one of the players is dead. You are dead when your HP reaches zero
 - Once a player is killed in battle, they remain dead until they battle again, at which point they are resurrected
 - When a player is ressurrected, the bot will announce it
 Resurrection Sickness will debuff players that have recently fallen in battle
@@ -79,22 +80,22 @@ You can battle the bot, and the bot will gain experience and items like a player
 - 3 consecutive wins causes Hot Streak (Rank 1) and Battle Fatigue (Rank 1)
 
 # List of current effects
-- `Hot Streak` (Rank 1) - +5% chance to deal a Critical Strike
-- `Battle Fatigue` (Rank 1) - +5% chance to miss
-- `Gushing Wound` (Rank 1) - target suffers 1% of their current HP during each turn
+- `Hot Streak` (Rank 1)` - +5% chance to deal a Critical Strike
+- `Battle Fatigue (Rank 1)` - +5% chance to miss
+- `Gushing Wound  (Rank 1)` - target suffers 1% of their current HP during each turn
 
 # Class Effects
 - Each class has specific effects that are applied in every battle
 
 # IRC Troll
-- SOCKS Proxy (Rank 1) - +5% chance to evade attack
+- `SOCKS Proxy (Rank 1)` - +5% chance to evade attack
 
 # Internet Tough Guy
-- Intimidation (Rank 1) - +5% chance to intimidate your opponent, decreasing their chance to hit by 5%
-- Edginess (Rank 1) - +5% chance to slice your opponent, causing a Gushing Wound
+- `Intimidation (Rank 1)` - +5% chance to intimidate your opponent, decreasing their chance to hit by 5%
+- `Edginess (Rank 1)` - +5% chance to slice your opponent, causing a Gushing Wound
 
 # Attention Whore
-- Dramatic Entrance (Rank 1) - +10% chance to distract your opponent, decreasing their chance to hit by 5%
+- `Dramatic Entrance (Rank 1)` - +10% chance to distract your opponent, decreasing their chance to hit by 5%
 
 # Effects
 - Effects can be beneficial or harmful
@@ -107,7 +108,7 @@ You can battle the bot, and the bot will gain experience and items like a player
 - Your attack type is determined by your class, level, and whether you have items available. By default all classes will perform melee attacks when there are no items available
 
 # Critical Strikes
-- There is a 5% chance to deal a Critical Strike, which doubles the total amount of damage dealt. This value can be augmented by effects.
+- There is a 5% chance to deal a `Critical Strike`, which doubles the total amount of damage dealt. This value can be augmented by effects.
 
 # Damage Type
 - This feature is intended to introduce an element of skill by allowing you to choose to attack players/classes that are vulnerable to the damage type your character deals. For example, Frost damage would be effective against a water type Pokemon (placeholder example: please replace)
@@ -119,9 +120,9 @@ You can battle the bot, and the bot will gain experience and items like a player
 - Classes can only equip items appropriate for their class, superfluous items may be traded with others
 
 # Equipping Items
-- !inventory will show the contents of your inventory
-- !equip Verbatim Item Name will work
-- !equip will equip any item that is similar to what you attempt to use as a convenience feature. For example: if you had an item called "Frozen Hot Pocket" you can equip it like so: !equip fro (assuming there is only one match)
+- `!inventory` will show the contents of your inventory
+- `!equip` Verbatim Item Name will work
+- `!equip` will equip any item that is similar to what you attempt to use as a convenience feature. For example: if you had an item called "Frozen Hot Pocket" you can equip it like so: !equip fro (assuming there is only one match)
 - If there are multiple matches for that search all matches will be shown in response
 - If you do not equip a specific item, your items will be used at random during each battle
 - If you have any, you can PM the bot to equip a specific item prior to a battle in order to enhance your ability to face your foe(s)
