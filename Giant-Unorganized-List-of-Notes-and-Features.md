@@ -8,15 +8,15 @@ There is a separate section at the bottom for technical/development details that
 
 # Note: currently in alpha development - documentation may be more up to date than the version of the game deployed on the bot.
 
-Getting started
+Getting started (not currently working)
 =================================
-Make sure you are registered and identified with NickServ
-Register yourself with the bot: /msg SpiffyRPG register
+- Make sure you are registered and identified with NickServ
+- Register yourself with the bot: /msg SpiffyRPG register
 !sjoin YourCharacterName Cat (where Cat is your Character Class - more on that below)
 
 # Character Classes and Stat
 =================================
-Each class has different strengths and weaknesses that affect HP, battle effects, and which items can be used. In addition, each class has specific effects that may help or hinder them in battle.
+- Each class has different strengths and weaknesses that affect HP, battle effects, and which items can be used. In addition, each class has specific effects that may help or hinder them in battle.
 
 ## IRC Troll
 - 3 STR
@@ -87,14 +87,20 @@ You can battle the bot, and the bot will gain experience and items like a player
 # Class Effects
 - Each class has specific effects that are applied in every battle
 
-# IRC Troll
+## IRC Troll
 - `SOCKS Proxy (Rank 1)` - Reduces opponent's chance to hit by 5%
 
-# Internet Tough Guy
+## Internet Tough Guy
 - `Edginess (Rank 1)` - +5% chance to slice your opponent, causing a Gushing Wound
 
-# Attention Whore
+## Attention Whore
 - `Dramatic Entrance (Rank 1)` - +10% chance to distract your opponent, reducing their chance to hit by 5%
+
+# Level Effects
+- Your level can also determine whether certain effects are applied.
+
+## Levels 1-5
+- Players 1-5 gain effect `Beginner's Luck` which increases chance to hit by 10%
 
 # Effects
 - Effects can be beneficial or harmful
