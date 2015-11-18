@@ -1,6 +1,6 @@
 SpiffyRPG
 =================================
-A gluten-free irc RPG. The theme is internet, technology, and IRC. Choose your character name and class, then battle others to gain experience and items. Your character becomes more powerful as your level increases, and grants access to the most powerful items.
+A gluten-free IRC RPG. The theme is internet, technology, and IRC. Choose your character name and class, then battle others to gain experience and items. Your character becomes more powerful as your level increases, and grants access to the most powerful items.
 
 Below is currently the living documentation for the game. Nothing is set and stone and everything is subject to change at this point since it's currently in development. Feel free to add your ideas :)
 
@@ -88,14 +88,13 @@ You can battle the bot, and the bot will gain experience and items like a player
 - Each class has specific effects that are applied in every battle
 
 # IRC Troll
-- `SOCKS Proxy (Rank 1)` - +5% chance to evade attack
+- `SOCKS Proxy (Rank 1)` - Reduces opponent's chance to hit by 5%
 
 # Internet Tough Guy
-- `Intimidation (Rank 1)` - +5% chance to intimidate your opponent, decreasing their chance to hit by 5%
 - `Edginess (Rank 1)` - +5% chance to slice your opponent, causing a Gushing Wound
 
 # Attention Whore
-- `Dramatic Entrance (Rank 1)` - +10% chance to distract your opponent, decreasing their chance to hit by 5%
+- `Dramatic Entrance (Rank 1)` - +10% chance to distract your opponent, reducing their chance to hit by 5%
 
 # Effects
 - Effects can be beneficial or harmful
@@ -106,6 +105,10 @@ You can battle the bot, and the bot will gain experience and items like a player
 
 # Attacks
 - Your attack type is determined by your class, level, and whether you have items available. By default all classes will perform melee attacks when there are no items available
+
+## Chance to hit
+- Base chance to hit is `80% + AGILITY`
+- Effects can augment this value
 
 # Critical Strikes
 - There is a 5% chance to deal a `Critical Strike`, which doubles the total amount of damage dealt. This value can be augmented by effects.
