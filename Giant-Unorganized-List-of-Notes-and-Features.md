@@ -6,64 +6,62 @@ Below is currently the living documentation for the game. Nothing is set and sto
 
 There is a separate section at the bottom for technical/development details that might not be interested to everyone
 
+# Note: currently in alpha development - documentation may be more up to date than the version of the game deployed on the bot.
+
 Getting started
 =================================
 Make sure you are registered and identified with NickServ
 Register yourself with the bot: /msg SpiffyRPG register
 !sjoin YourCharacterName Cat (where Cat is your Character Class - more on that below)
 
-Character Classes
+# Character Classes and Stat
 =================================
 Each class has different strengths and weaknesses that affect HP, battle effects, and which items can be used. In addition, each class has specific effects that may help or hinder them in battle.
 
-IRC Troll
-Initial Stats
-3 STR
-8 PER
-9 END
-9 CHA
-9 INT
-3 AGI
-5 LUC
+## IRC Troll
+- 3 STR
+- 8 PER
+- 9 END
+- 9 CHA
+- 9 INT
+- 3 AGI
+- 5 LUC
 Weapons
 Merriam-Webster Dictionary
 Hate
 
-Internet Tough Guy
-Initial Stats
-10 STR
-5 PER
-9 END
-3 CHA
-1 INT
-8 AGI
-2 LUC
+## Internet Tough Guy
+- 10 STR
+- 5 PER
+- 9 END
+- 3 CHA
+- 1 INT
+- 8 AGI
+- 2 LUC
+
 Weapons
 Sharp edge of a Mtn. Dew can
 Brass Knuckles
 Switchblade comb / mall ninja stuff ;)
 
-Attention Whore
-Initial Stats
-3 STR
-5 PER
-4 END
-10 CHA
-6 INT
-3 AGI
-4 LUC
+## Attention Whore
+- 3 STR
+- 5 PER
+- 4 END
+- 10 CHA
+- 6 INT
+- 3 AGI
+- 4 LUC
 
-Bot
+## Bot
 TBD
 
-HP
-Your total health points is determined by this formula
+## Health Points
+Your total health points is determined by this formula. Your HP can also be augmented by items and effects.
 
-`player_level * (stats["strength"] + stats["endurance"])`
+`player_level * (STRENGTH + ENDURANCE)`
 
-This value can be augmented by item effects
-
-Battles
+## Battles
 - !battle [irc nick] starts a battle and the battle continues until one of the players is dead. You are dead when your HP reaches zero
 - Once a player is killed in battle, they remain dead until they battle again, at which point they are resurrected
 - When a player is ressurrected, the bot will announce it
@@ -77,13 +75,13 @@ You can battle the bot, and the bot will gain experience and items like a player
 - Battles should be recorded so that they can be replayed
 
 # Streaks
-Consecutive wins or losses can cause different effects
-3 consecutive wins causes Hot Streak (Rank 1) and Battle Fatigue (Rank 1)
+- Consecutive wins or losses can cause different effects
+- 3 consecutive wins causes Hot Streak (Rank 1) and Battle Fatigue (Rank 1)
 
 # List of current effects
-Hot Streak (Rank 1) - +5% chance to deal a Critical Strike
-Battle Fatigue (Rank 1) - +5% chance to miss
-Gushing Wound (Rank 1) - target suffers 1% of their current HP during each turn
+- `Hot Streak` (Rank 1) - +5% chance to deal a Critical Strike
+- `Battle Fatigue` (Rank 1) - +5% chance to miss
+- `Gushing Wound` (Rank 1) - target suffers 1% of their current HP during each turn
 
 # Class Effects
 - Each class has specific effects that are applied in every battle
@@ -96,7 +94,7 @@ Gushing Wound (Rank 1) - target suffers 1% of their current HP during each turn
 - Edginess (Rank 1) - +5% chance to slice your opponent, causing a Gushing Wound
 
 # Attention Whore
-Dramatic Entrance (Rank 1) - +10% chance to distract your opponent, decreasing their chance to hit by 5%
+- Dramatic Entrance (Rank 1) - +10% chance to distract your opponent, decreasing their chance to hit by 5%
 
 # Effects
 - Effects can be beneficial or harmful
@@ -106,10 +104,10 @@ Dramatic Entrance (Rank 1) - +10% chance to distract your opponent, decreasing t
 - Events can also cause effects: e.g. increased experienced gained from battles on weekends
 
 # Attacks
-Your attack type is determined by your class, level, and whether you have items available. By default all classes will perform melee attacks when there are no items available
+- Your attack type is determined by your class, level, and whether you have items available. By default all classes will perform melee attacks when there are no items available
 
 # Critical Strikes
-There is a 5% chance to deal a Critical Strike, which doubles the total amount of damage dealt. This value can be augmented by effects.
+- There is a 5% chance to deal a Critical Strike, which doubles the total amount of damage dealt. This value can be augmented by effects.
 
 # Damage Type
 - This feature is intended to introduce an element of skill by allowing you to choose to attack players/classes that are vulnerable to the damage type your character deals. For example, Frost damage would be effective against a water type Pokemon (placeholder example: please replace)
