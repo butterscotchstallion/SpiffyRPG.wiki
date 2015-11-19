@@ -11,10 +11,6 @@
 - 3 AGI
 - 5 LUC
 
-Weapons
-Merriam-Webster Dictionary
-Hate
-
 ## Internet Tough Guy
 - 10 STR
 - 5 PER
@@ -23,11 +19,6 @@ Hate
 - 1 INT
 - 8 AGI
 - 2 LUC
-
-Weapons
-Sharp edge of a Mtn. Dew can
-Brass Knuckles
-Switchblade comb / mall ninja stuff ;)
 
 ## Attention Whore
 - 3 STR
