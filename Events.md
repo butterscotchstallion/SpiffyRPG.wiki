@@ -1,4 +1,4 @@
-# Events
+## Event triggers
 Events can occur randomly, or on a schedule. Depending on the event, different effects can be applied.
 
 ## Participants
