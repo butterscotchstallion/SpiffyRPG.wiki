@@ -18,7 +18,7 @@ Open Source Contributor | 1     | Resolved: Cannot reproduce | The Open Source C
 Open Source Contributor | 2     | Torvald's Fury             | The Open Source Contributor delivers a deadly vitriolic rant.
 Black Hat               | 1     | kill -9                    | This kills the process.
 Black Hat               | 2     | Rootkit                    | ["ACID BURN SEZ LEAVE B4 U R EXPUNGED"](https://youtu.be/2efhrCxI4J0)
-Internet Tough Guy      | 1     | 360 NO-SCOPE               | "fukken owned u noob"
+Internet Tough Guy      | 1     | 360 NO-SCOPE               | "aaa"
 Internet Tough Guy      | 2     | Five Point Palm Exploding Heart Technique    | "fukken owned u noob"(https://youtu.be/NL7nLSSSWjw)
 
 
