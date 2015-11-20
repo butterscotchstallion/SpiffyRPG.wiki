@@ -44,7 +44,7 @@ You can battle the bot, and the bot will gain experience and items like a player
 # Class Effects
 - Each class has specific effects that are applied in every battle
 
-## IRC Troll
+## Open Source Contributor
 - `SOCKS Proxy (Rank 1)` - Reduces opponent's chance to hit by 5%
 
 ## Internet Tough Guy
