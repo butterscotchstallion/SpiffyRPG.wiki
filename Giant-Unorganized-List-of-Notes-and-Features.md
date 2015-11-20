@@ -52,7 +52,7 @@ You can battle the bot, and the bot will gain experience and items like a player
 
 ## Attention Whore
 - `Dramatic Entrance (Rank 1)` - +10% chance to distract your opponent, reducing their chance to hit by 5%
-- `Cunty Atmosphere (Rank 1` - Reduces opponent's chance to hit by 5%
+- `Cunty Atmosphere (Rank 1)` - Reduces opponent's chance to hit by 5%
 
 # Level Effects
 - Your level can also determine whether certain effects are applied.
