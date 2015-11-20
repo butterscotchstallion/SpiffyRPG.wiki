@@ -3,7 +3,7 @@
 - Each class is loosely based on an archetype that guides the theme in abilities and items that class can acquire. Each archetype has different strengths and weaknesses.
 
 ## Open Source Contributor
-- Based on the Wizard archetype, the Open Source Contributor attacks their foes with arcane magicks learned in the open source community.
+- Based on the Wizard archetype, the Open Source Contributor attacks their foes with arcane magicks learned while hacking on open source projects.
 - The `Open Source Contributor` take 20% additional damage from physical attacks.
 
 ## Internet Tough Guy
