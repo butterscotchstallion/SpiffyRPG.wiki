@@ -10,7 +10,7 @@ Internet Tough Guy      | 1     | Navy Seals Copypasta | He graduated at the top
 Internet Tough Guy      | 2     | Backtrace            | Consequences will never be the same
 
 ## Finishing Moves
-Each class has a unique finishing move that they will perform if they get the killing blow.
+Each class has unique finishing moves that they will perform if they get the killing blow.
 
 Class                   | Level | Finishing Move             | Ability Description 
 ------------------------|-------|----------------------------|--------------------- 
