@@ -1,1 +1,19 @@
-Welcome to the SpiffyRPG wiki!
+Welcome to the SpiffyRPG wiki! Check out the sidebar for detailed information on specific areas.
+
+## Quick Start
+1. You need to be registered with NickServ to talk to the bot: `/msg nickserv help register`. Don't forget to check your email for the confirmation.
+2. Register a user with the bot: `/msg SpiffyRPG register`
+3. Choose your class: `!sjoin`
+
+## Basic Commands
+
+### !sjoin
+- This command joins the game with the class you specify
+
+### !sinfo [nick]
+- Shows information about a player's character
+
+### !ssummon
+- Summons a random monster identical to your level
+
+
