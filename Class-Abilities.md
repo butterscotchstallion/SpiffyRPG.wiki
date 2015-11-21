@@ -4,10 +4,13 @@ Class                   | Level | Ability Name         | Ability Description
 ------------------------|-------|----------------------|--------------------- 
 Open Source Contributor | 1     | Force Push           | `git push -f`
 Open Source Contributor | 2     | Blocker Issue        | A JIRA Blocker Issue, high priority!
+Open Source Contributor | 3     | Fork                 | Not just for contributing anymore!
 Black Hat               | 1     | Righteous Hack       | ["Look, you wanna be elite? You gotta do a righteous hack."](https://youtu.be/vbZB21sxdqk)
 Black Hat               | 2     | 0day                 | The Black Hat's cache of undisclosed vulnerabilities are a formidable tool.
+Black Hat               | 3     | Botnet               | The Black Hat uses a botnet to overwhelm their target.
 Internet Tough Guy      | 1     | Navy Seals Copypasta | He graduated at the top of his class
 Internet Tough Guy      | 2     | Backtrace            | Consequences will never be the same
+Internet Tough Guy      | 3     | DDoS                 | phat packets comin
 
 ## Finishing Moves
 Each class has unique finishing moves that they will perform if they get the killing blow.
