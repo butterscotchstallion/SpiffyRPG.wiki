@@ -1,16 +1,19 @@
 Class abilities are used at random during each turn. New abilities are unlocked when your character gains levels.
 
-Class                   | Level | Ability Name         | Ability Description 
-------------------------|-------|----------------------|--------------------- 
-Open Source Contributor | 1     | Force Push           | `git push -f`
-Open Source Contributor | 2     | Blocker Issue        | A JIRA Blocker Issue, high priority!
-Open Source Contributor | 3     | Fork                 | Not just for contributing anymore!
-Black Hat               | 1     | Righteous Hack       | ["Look, you wanna be elite? You gotta do a righteous hack."](https://youtu.be/vbZB21sxdqk)
-Black Hat               | 2     | 0day                 | The Black Hat's cache of undisclosed vulnerabilities are a formidable tool.
-Black Hat               | 3     | Botnet               | The Black Hat uses a botnet to overwhelm their target.
-Internet Tough Guy      | 1     | Navy Seals Copypasta | He graduated at the top of his class
-Internet Tough Guy      | 2     | Backtrace            | Consequences will never be the same
-Internet Tough Guy      | 3     | DDoS                 | phat packets comin
+Class                   | Level | Ability Name          | Ability Description 
+------------------------|-------|-----------------------|--------------------- 
+Open Source Contributor | 1     | Force Push            | `git push -f`
+Open Source Contributor | 2     | Blocker Issue         | A JIRA Blocker Issue, high priority!
+Open Source Contributor | 3     | Fork                  | Not just for contributing anymore!
+Open Source Contributor | 4     | Squash Commits        | Squash those merge commits!
+Black Hat               | 1     | Righteous Hack        | ["Look, you wanna be elite? You gotta do a righteous hack."](https://youtu.be/vbZB21sxdqk)
+Black Hat               | 2     | 0day                  | The Black Hat's cache of undisclosed vulnerabilities are a formidable tool.
+Black Hat               | 3     | Botnet                | The Black Hat uses a botnet to overwhelm their target.
+Black Hat               | 4     | Social Engineering    | The Black Hat uses Social Engineering to discover their target's vulnerabilities.
+Internet Tough Guy      | 1     | Navy Seals Copypasta  | He graduated at the top of his class
+Internet Tough Guy      | 2     | Backtrace             | Consequences will never be the same
+Internet Tough Guy      | 3     | DDoS                  | phat packets comin
+Internet Tough Guy      | 4     | Delusions of Grandeur | I'm the best and everyone should know it!
 
 ## Finishing Moves
 Each class has unique finishing moves that they will perform if they get the killing blow.
