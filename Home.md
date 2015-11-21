@@ -16,4 +16,10 @@ Welcome to the SpiffyRPG wiki! Check out the sidebar for detailed information on
 ### !ssummon
 - Summons a random monster identical to your level
 
+## These highlights are annoying. Help!
+Below are instructions for disabling highlights
+
+### Weechat
+- `/script install autosetbuffer.pl` - This script will allow you to persist buffer property changes
+- /autosetbuffer add irc.freenode.#spiffyrpg highlight_words "-"
 
