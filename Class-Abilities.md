@@ -19,10 +19,13 @@ Class                   | Level | Finishing Move             | Ability Descripti
 ------------------------|-------|----------------------------|--------------------- 
 Open Source Contributor | 1     | Resolved: Cannot reproduce | The Open Source Contributor removes their opponent's ability to reproduce
 Open Source Contributor | 2     | Torvald's Fury             | The Open Source Contributor delivers a deadly vitriolic rant.
+Open Source Contributor | 3     | Resolved: Invalid           | The Open Source Contributor marks their opponent 'Invalid'.
 Black Hat               | 1     | kill -9                    | This kills the process.
 Black Hat               | 2     | Rootkit                    | ["ACID BURN SEZ LEAVE B4 U R EXPUNGED"](https://youtu.be/2efhrCxI4J0)
+Black Hat               | 3     | Persistent Malware         | Might as well flatten and reinstall...
 Internet Tough Guy      | 1     | 360 NO-SCOPE               | "YEAAAAAAAAAH!!!!! I F***ING OWNED THAT B*TCH!!!! gET 360 NOSCOPED AND #SHREKT!!!!"
 Internet Tough Guy      | 2     | Five Point Palm Exploding Heart Technique    | ["Quite simply, the deadliest blow in all of martial arts. He hits you with his fingertips at 5 different pressure points on your body, and then lets you walk away. But once you've taken five steps your heart explodes inside your body and you fall to the floor, dead."](https://youtu.be/NL7nLSSSWjw)
+Internet Tough Guy      | 3     | Empty Threat               | Scary if it was believable!
 
 
 
