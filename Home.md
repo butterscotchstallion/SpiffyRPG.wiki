@@ -1,7 +1,8 @@
 Welcome to the SpiffyRPG wiki! Check out the sidebar for detailed information on specific areas.
 
 ## Joining the channel
-- #spiffyrpg is on chat.freenode.net
+- `#SpiffyRPG` is on `chat.freenode.net`
+- Join `#SpiffyRPG-dev` if you have questions, comments, or suggestions
 
 ## Quick Start
 1. You need to be registered with NickServ to talk to the bot: `/msg nickserv help register`. Don't forget to check your email for the confirmation.
