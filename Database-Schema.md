@@ -104,7 +104,7 @@ CREATE TABLE spiffyrpg_item_effects(
                           item_id INT,
                           effect_id INT,
                           effect_on_possession VARCHAR(1) DEFAULT 0,
-                          duration_in_second INT DEFAULT 0,
+                          duration_in_seconds INT DEFAULT 0,
                           created_at TIMESTAMP);
 ```
 
