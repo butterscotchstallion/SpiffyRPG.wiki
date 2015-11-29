@@ -1,15 +1,3 @@
-## spiffyrpg_players
-Players are a subset of Units. `user_id` refers to the Limnoria user.
-```
-CREATE TABLE spiffyrpg_players(
-                          id INTEGER PRIMARY KEY AUTOINCREMENT,
-                          unit_type_id INTEGER,
-                          character_name TEXT,
-                          experience_gained INTEGER DEFAULT 0,
-                          user_id INTEGER,
-                          created_at TIMESTAMP);
-```
-
 ## spiffyrpg_units
 NPCs!
 ```
