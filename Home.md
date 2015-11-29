@@ -1,14 +1,18 @@
 Welcome to the SpiffyRPG wiki! Check out the sidebar for detailed information on specific areas.
 
+## Note
+- This game is currently in *alpha* status. This documentation may not always be up to date, and many things will not work as expected. Please bear with us while we create something awesome.
+
 ## Joining the channel
 - `#SpiffyRPG` is on `chat.freenode.net`
-- Join `#SpiffyRPG-dev` if you have questions, comments, or suggestions
+- Join `#SpiffyRPG-dev` if you have questions, comments, or suggestions. You can also see updates to the project there.
 
 ## Quick Start
-1. You need to be registered with NickServ to talk to the bot: `/msg nickserv help register`. Don't forget to check your email for the confirmation.
-2. Register a user with the bot: `/msg SpiffyRPG register`
+1. You need to be [registered with NickServ on freenode](https://freenode.net/faq.shtml#nicksetup) to talk to the bot. Don't forget to check your email for the confirmation. (View instructions for registering with NickServ on freenode](https://freenode.net/faq.shtml#nicksetup)
+2. Register a user with the bot by issuing this command: `/query SpiffyRPG register`
 3. Choose your class: `!class`
 4. Please take a moment to review [the rules](https://github.com/butterscotchstallion/SpiffyRPG/wiki/Rules)
+5. Check out the rest of the wiki!
 
 ## Basic Commands
 
