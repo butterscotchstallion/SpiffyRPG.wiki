@@ -1,5 +1,5 @@
 ## What is SpiffyRPG?
-SpiffyRPG is a [MUD](https://en.wikipedia.org/wiki/MUD) that takes place on [IRC](https://en.wikipedia.org/wiki/Internet_Relay_Chat). Users play the game by interacting with the bot and other players.
+SpiffyRPG is a [MUD](https://en.wikipedia.org/wiki/MUD) that takes place on [IRC](https://en.wikipedia.org/wiki/Internet_Relay_Chat). Users play the game by interacting with a bot in the IRC channel and other players.
 
 ## Note
 - This game is currently in *alpha* status. This documentation may not always be up to date, and many things will not work as expected. Please bear with us while we create something awesome.
