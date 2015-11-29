@@ -16,7 +16,9 @@ NPCs!
 CREATE TABLE spiffyrpg_units(
                           id INTEGER PRIMARY KEY AUTOINCREMENT,
                           name TEXT,
-                          type_id INT,
+                          experience INT,
+                          limnoria_user_id INT,
+                          unit_type_id INT, 
                           created_at TIMESTAMP);
 ```
 
