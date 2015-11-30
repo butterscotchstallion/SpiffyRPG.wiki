@@ -53,7 +53,7 @@ Hacker                            | 51-60     |  Your contributions to the open 
 ## Troll
 Title                                  | Level      | Description
 ----------------------------------|-------------|---------------
-Edgy Teenager                | 01-10     | Riddled with profanity and invective speech, your attempts are occasionally effective but obvious
+Edgy Teenager                | 01-03     | Riddled with profanity and invective speech, your attempts are occasionally effective but obvious
 Ambiguous Troll      | 05-08 | You've become a little less obvious and often deceive others
 Creeper | 11-20     | :3
 Attention Whore | 21-30     | Anyone have snapchat? btw im a girl
