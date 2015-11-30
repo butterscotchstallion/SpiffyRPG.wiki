@@ -1,5 +1,7 @@
 # RPSLV battle system
 
+![Rock Paper Scissors Lizard Spock diagram](https://i.imgur.com/5tub49q.jpg)
+
 Requires:
 - items (weapons, health, shields)
 - untransferrable items - base RPSLV weapons
