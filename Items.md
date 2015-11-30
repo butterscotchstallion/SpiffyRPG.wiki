@@ -18,12 +18,14 @@ Stage | Minimum Level | Class      | Title                  | Item              
 ------|---------------|------------|------------------------|-----------------------|------------|-----------|----------
 1     | 1             | Zen Master | Support Channel Parrot | Please wait for staff | Rock       | Player    | No
 1     | 1             | Zen Master | Support Channel Parrot | Not A Social Channel  | Scissors   | NPC       | Yes
-2     | 5             | Zen Master | Helpful Poster         | Check Spam Folder     | Paper      | Player    | Yes
-2     | 5             | Zen Master | Helpful Poster         | ?                     | Scissors   | Player    | Yes
-2     | 5             | Zen Master | Helpful Poster         | ?                     | Paper      | NPC       | Yes
-2     | 5             | Zen Master | Helpful Poster         | Check Spam Folder     | Rock       | NPC       | Yes
-3     | 9             | Zen Master | Helpful Poster         | Insightful Answer     | Lizard     | Player    | Yes
-3     | 9             | Zen Master | Helpful Poster         | Insightful Answer     | Lizard     | NPC       | Yes
+2     | 5             | Zen Master | Defective Automaton    | Check Spam Folder     | Paper      | Player    | Yes
+2     | 5             | Zen Master | Defective Automaton    | !ops                  | Paper      | NPC       | Yes
+2     | 5             | Zen Master | Defective Automaton    | PC LOAD LETTER        | Scissors   | Player    | Yes
+2     | 5             | Zen Master | Defective Automaton    | free_speech.jpg       | Rock       | NPC       | Yes
+3     | 9             | Zen Master | Helpful Poster         | SENDPASS              | Lizard     | Player    | Yes
+3     | 9             | Zen Master | Helpful Poster         | Steak Burrito         | Lizard     | NPC       | Yes
+3     | 9             | Zen Master | Helpful Poster         | John Cena             | Spock      | Player    | Yes
+3     | 9             | Zen Master | Helpful Poster         | Stone Cold Stunner    | Spock      | NPC       | Yes
 
 ## Hacker
 Stage | Minimum Level | Class  | Title                     | Item                 | Item Type  | Unit Type | Can PvP?
@@ -32,8 +34,12 @@ Stage | Minimum Level | Class  | Title                     | Item               
 1     | 1             | Hacker | Lamer                     | RamPaGe ToolZ 2.0    | Scissors   | NPC       | Yes
 2     | 5             | Hacker | Inexperienced Tinkerer    | SQL Injection        | Paper      | Player    | Yes
 2     | 5             | Hacker | Inexperienced Tinkerer    | SQL Injection        | Paper      | NPC       | Yes
+2     | 5             | Hacker | Inexperienced Tinkerer    | 0day                 | Rock       | NPC       | Yes
+2     | 5             | Hacker | Inexperienced Tinkerer    | Botnet               | Scissors   | Player    | Yes
 3     | 9             | Hacker | Computer Science Graduate | Buffer Overflow      | Lizard     | Player    | Yes
 3     | 9             | Hacker | Computer Science Graduate | Buffer Overflow      | Lizard     | NPC       | Yes
+3     | 9             | Hacker | Computer Science Graduate | Social Engineering   | Spock      | Player    | Yes
+3     | 9             | Hacker | Computer Science Graduate | Backtrace            | Spock      | NPC       | Yes
 
 ## Troll
 Stage | Minimum Level | Class   | Title                  | Item                         | Item Type  | Unit Type | Can PvP?
@@ -44,4 +50,6 @@ Stage | Minimum Level | Class   | Title                  | Item                 
 2     | 5             | Troll | Ambiguous Troll | Deliberate Obtusion      | Paper      | NPC       | Yes
 3     | 9             | Troll | Creeper         | pics or it didn't happen | Lizard     | Player    | Yes
 3     | 9             | Troll | Creeper         | pics or it didn't happen | Lizard     | NPC       | Yes
+3     | 9             | Troll | Creeper         | :333333333               | Spock      | Player    | Yes
+3     | 9             | Troll | Creeper         | Peacocking               | Spock      | NPC       | Yes
 
