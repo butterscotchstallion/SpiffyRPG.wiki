@@ -13,7 +13,7 @@ All units start with a weapon and they gain more weapons as they progress in lev
 ## Stages and Level Ranges
 
 Stage | Minimum Level | Class      | Title                  | Item                 | Item Type  | Unit Type | Can PvP?
-------|---------------|------------|------------------------|----------------------|------------|-----------|
+------|---------------|------------|------------------------|----------------------|------------|-----------|----------
 1     | 1             | Zen Master | Support Channel Parrot | Answer Redux         | Rock       | Player    | No
 1     | 1             | Zen Master | Support Channel Parrot | Not A Social Channel | Scissors   | NPC       | Yes
 2     | 11            | Zen Master | Helpful Poster         | Check Spam Folder    | Paper      | Player    | Yes
