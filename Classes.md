@@ -42,7 +42,7 @@ Enlightened                   | 51-60     | A lifetime of training has rewarded 
 ## Hacker
 Title                                  | Level      | Description
 ----------------------------------|-------------|---------------
-l33t h4x0r                         | 01-03     | You've seen Hackers a few times but have no clue what you're doing.
+Lamer                        | 01-03     | You've seen Hackers a few times but have no clue what you're doing.
 Inexperienced Tinkerer      | 05-08 | You are able to retain and occasionally paraphrase correct information.
 Computer Science Graduate | 09-20     | You've heard of Big O Notation but you've never used Version Control before.
 Engineering Intern           | 21-30     | You managed to get someone to hire you, but you still have a lot to learn.
