@@ -22,10 +22,10 @@ Stage | Minimum Level | Class      | Title                  | Item              
 2     | 5             | Zen Master | Defective Automaton    | !ops                  | Paper      | NPC       | Yes
 2     | 5             | Zen Master | Defective Automaton    | PC LOAD LETTER        | Scissors   | Player    | Yes
 2     | 5             | Zen Master | Defective Automaton    | free_speech.jpg       | Rock       | NPC       | Yes
-3     | 9             | Zen Master | Helpful Poster         | SENDPASS              | Lizard     | Player    | Yes
-3     | 9             | Zen Master | Helpful Poster         | Steak Burrito         | Lizard     | NPC       | Yes
-3     | 9             | Zen Master | Helpful Poster         | John Cena             | Spock      | Player    | Yes
-3     | 9             | Zen Master | Helpful Poster         | Stone Cold Stunner    | Spock      | NPC       | Yes
+3     | 9             | Zen Master | Helpful Poster         | WALLOPS               | Lizard     | Player    | Yes
+3     | 9             | Zen Master | Helpful Poster         | WALLOPS               | Lizard     | NPC       | Yes
+3     | 9             | Zen Master | Helpful Poster         | SILENCE               | Spock      | Player    | Yes
+3     | 9             | Zen Master | Helpful Poster         | SILENCE               | Spock      | NPC       | Yes
 
 ## Hacker
 Stage | Minimum Level | Class  | Title                     | Item                 | Item Type  | Unit Type | Can PvP?
