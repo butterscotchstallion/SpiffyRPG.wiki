@@ -1,5 +1,7 @@
 # Classes
-The classes are based on a Rock, Paper Scissors system. Each class represents an archetype, and there are many subsets of each archetype.
+The classes are based on a Rock, Paper Scissors, Lizard, Spock system. Each class represents an archetype, and there are many subsets of each archetype. The below picture illustrates the strengths and weaknesses of each weapon.
+
+[Rock Paper Scissors Lizard Spock diagram](https://i.imgur.com/5tub49q.jpg)
 
 # Lore
 
