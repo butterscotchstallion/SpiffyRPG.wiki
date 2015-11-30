@@ -81,3 +81,5 @@ At level X, players and monsters automatically acquire 2 more weapons (RPS). Pla
 
 ### Stage 3
 At level Y, players and monsters automatically acquire 2 more weapons (RPSLV). Players can now (only) PVP against other stage-3 players, and can only attack stage-3 monsters.
+
+
