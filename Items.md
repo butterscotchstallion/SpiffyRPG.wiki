@@ -18,7 +18,7 @@ Stage | Minimum Level | Class      | Title                  | Item              
 ------|---------------|------------|------------------------|-----------------------|------------
 1     | 1             | Zen Master | Support Channel Parrot | Please wait for staff | Rock       
 2     | 5             | Zen Master | Defective Automaton    | Check Spam Folder     | Paper     
-2     | 5             | Zen Master | Defective Automaton    | PC LOAD LETTER        | Scissors  
+2     | 5             | Zen Master | Defective Automaton    | Not A Social Channel  | Scissors  
 3     | 9             | Zen Master | Helpful Poster         | WALLOPS               | Lizard     
 3     | 9             | Zen Master | Helpful Poster         | SILENCE               | Spock     
 
@@ -35,7 +35,7 @@ Stage | Minimum Level | Class  | Title                     | Item               
 Stage | Minimum Level | Class   | Title           | Item                     | Item Type 
 ------|---------------|---------|-----------------|--------------------------|------------
 1     | 1             | Troll   | Edgy Teenager   | Crapflood                | Rock      
-1     | 1             | Troll   | Ambiguous Troll | Mass Highlight           | Paper       
+1     | 5             | Troll   | Ambiguous Troll | Mass Highlight           | Paper       
 2     | 5             | Troll   | Ambiguous Troll | Deliberate Obtusion      | Scissors
 3     | 9             | Troll   | Creeper         | pics or it didn't happen | Lizard     
 3     | 9             | Troll   | Creeper         | :333333333               | Spock      
