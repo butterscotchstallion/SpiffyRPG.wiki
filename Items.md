@@ -7,11 +7,11 @@ There are some distinctions between players and NPCs that primarily exist for ba
 ## Player versus Player combat
 Stage One players cannot battle other players. This motivates the player to gain experience and items by attacking NPCs and engaging in battles they will always win, and thus gain experience and items.
 
-## Base Items
-All units start with a weapon and they gain more weapons as they progress in level.
-
 ## Stages and Level Ranges
 The item names should become more "impressive" as the unit progresses in level. For example, a level one `Hacker`'s title is `Lamer` and accordingly, this unit cannot perform the same attacks that a level fifty `Hacker` could. This is just the base list of items, basically "starting weapons" that each unit is guaranteed to have when they reach the minimum level. Units can acquire more items by battling, completing dungeons, and completing quests.
+
+## Base Items
+Below are the items you'll unlock automatically as your level increases.
 
 ## Zen Master
 Stage | Minimum Level | Class      | Title                  | Item                  | Item Type  
