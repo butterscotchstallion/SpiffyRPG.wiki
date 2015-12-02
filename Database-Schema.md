@@ -123,3 +123,15 @@ CREATE TABLE spiffyrpg_dungeons(
                           available_end_date TIMESTAMP,
                           created_at TIMESTAMP);
 ```
+
+## spiffyrpg_dungeon_units
+Permanent units within a specific dungeon
+
+```
+CREATE TABLE spiffyrpg_dungeon_units(
+                          id INTEGER PRIMARY KEY AUTOINCREMENT,
+                          unit_id INT,
+                          dungeon_id INT,
+                          level INT,
+                          created_at TIMESTAMP); 
+```
