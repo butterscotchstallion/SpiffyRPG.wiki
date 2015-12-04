@@ -32,13 +32,13 @@ CREATE TABLE spiffyrpg_unit_type_titles(
 ```
 
 ## spiffyrpg_unit_dialogue
+This table contains unique dialogue for each unit.
 ```
 CREATE TABLE spiffyrpg_unit_dialogue(
                           id INTEGER PRIMARY KEY AUTOINCREMENT,
                           dialogue TEXT,
                           context TEXT,
                           unit_id INT,
-                          unit_type_id INT,
                           created_at TIMESTAMP);
 ```
 
