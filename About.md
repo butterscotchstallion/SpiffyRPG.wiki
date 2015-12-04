@@ -2,7 +2,7 @@
 SpiffyRPG is a [MUD](https://en.wikipedia.org/wiki/MUD) that takes place on [IRC](https://en.wikipedia.org/wiki/Internet_Relay_Chat). Users play the game by interacting with a bot in the IRC channel and other players.
 
 ## Note
-- This game is currently in *alpha* status. This documentation may not always be up to date, and many things will not work as expected. Please bear with us while we create something awesome.
+- This game is currently in *alpha* development status. This documentation may not always be up to date, and many things will not work as expected. Please bear with us while we create something awesome, and feel free to provide feedback! Your feedback helps us make a better game.
 
 ## Joining the channel
 - `#SpiffyRPG` is on `chat.freenode.net`
@@ -20,8 +20,20 @@ SpiffyRPG is a [MUD](https://en.wikipedia.org/wiki/MUD) that takes place on [IRC
 ### !class
 - Select your class. You must select your class before you can participate in the game.
 
+### !i
+- Show information about yourself or someone else
+
+### !look
+- Look around the dungeon for monsters
+
+### !attack [target] [weapon type]
+- Attack a monster in the dungeon. As a player, you start with a `rock`. [Read more about the Battle System](https://github.com/butterscotchstallion/SpiffyRPG/wiki/Battle-System)
+
 ### !inspect [unit]
 - Shows information about a unit. 
+
+### !seance
+- Attempt to communicate with the dead
 
 ## These highlights are annoying. Help!
 Below are instructions for disabling highlights
