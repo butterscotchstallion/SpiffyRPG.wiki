@@ -38,6 +38,7 @@ CREATE TABLE spiffyrpg_unit_dialogue(
                           dialogue TEXT,
                           context TEXT,
                           unit_id INT,
+                          unit_type_id INT,
                           created_at TIMESTAMP);
 ```
 
