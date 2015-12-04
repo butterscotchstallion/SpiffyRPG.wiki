@@ -33,7 +33,7 @@ CREATE TABLE spiffyrpg_unit_type_titles(
 
 ## spiffyrpg_unit_dialogue
 ```
-CREATE TABLE spiffyrpg_dialogue(
+CREATE TABLE spiffyrpg_unit_dialogue(
                           id INTEGER PRIMARY KEY AUTOINCREMENT,
                           dialogue TEXT,
                           context TEXT,
