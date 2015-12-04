@@ -35,7 +35,7 @@ CREATE TABLE spiffyrpg_unit_type_titles(
 ```
 CREATE TABLE spiffyrpg_dialogue(
                           id INTEGER PRIMARY KEY AUTOINCREMENT,
-                          name TEXT,
+                          dialogue TEXT,
                           context TEXT,
                           unit_id INT,
                           created_at TIMESTAMP);
