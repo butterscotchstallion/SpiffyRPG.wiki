@@ -25,11 +25,14 @@ Player attacks a monster or another player
   - (assumes monsters use random weapon) if you attack a monster without specifying weapon, choose the player's weapon randomly for each round
   - give monsters RPS/RPSLV AI
 
-## PVP
-- target player must accept challenge within X time
-  - players that are /away or .away don't appear on the map and can't be battled
-- battle is decided by best of X rounds
+## PvP
+- Target player must accept challenge within X time
+  - Players that are /away or .away don't appear on the map and can't be battled
+- Battle is decided by best of X rounds
   - later mod: number of rounds progresses with level of lowest participant
+- Accepting a challenge enables those players to attack each other for three rounds or until one of the players dies
+- When either side takes damage, it is announced to both players
+- The outcome is announced to the channel
 
 ## Hostile NPCs
 - accepts all challenges
@@ -81,5 +84,4 @@ At level X, players and monsters automatically acquire 2 more weapons (RPS). Pla
 
 ### Stage 3
 At level Y, players and monsters automatically acquire 2 more weapons (RPSLV). Players can now (only) PVP against other stage-3 players, and can only attack stage-3 monsters.
-
 
