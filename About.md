@@ -24,9 +24,9 @@ SpiffyRPG is a [MUD](https://en.wikipedia.org/wiki/MUD) that takes place on [IRC
 - Show information about yourself or someone else
 
 ### !look
-- Look around the dungeon for monsters
+- Look around the dungeon for monsters. Each monster has a unique name that you can target using the next command.
 
-### ![rock|paper|scissors|lizard|spock]
+### ![rock|paper|scissors|lizard|spock] <target>
 - Attack a monster in the dungeon using the specified weapon type. As a player, you start with a `rock`. [Read more about the Battle System](https://github.com/butterscotchstallion/SpiffyRPG/wiki/Battle-System)
 
 ### !inspect [unit]
