@@ -35,6 +35,11 @@ SpiffyRPG is a [MUD](https://en.wikipedia.org/wiki/MUD) that takes place on [IRC
 ### !seance
 - Attempt to communicate with the dead
 
+# Tips and Tricks
+
+## Notices
+- The bot uses notices to communicate. Some clients send notices to the status window, or somewhere else. You can ensure the notices will always appear in the same place by opening a query with the bot. You can do so by issuing this command: `/query SpiffyRPG`
+
 ## These highlights are annoying. Help!
 Below are instructions for disabling highlights
 
