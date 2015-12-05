@@ -21,17 +21,17 @@ Player attacks a monster or another player
 ".b Player2"
 ".b Monster [weapon]"
 
-- later mods:
+## Later mods:
   - (assumes monsters use random weapon) if you attack a monster without specifying weapon, choose the player's weapon randomly for each round
   - give monsters RPS/RPSLV AI
 
-PVP: 
+## PVP
 - target player must accept challenge within X time
   - players that are /away or .away don't appear on the map and can't be battled
 - battle is decided by best of X rounds
   - later mod: number of rounds progresses with level of lowest participant
 
-Monster:
+## Hostile NPCs
 - accepts all challenges
 - battle is to the death
 
