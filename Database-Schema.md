@@ -1,5 +1,6 @@
 ## spiffyrpg_units
-All units, including players. `limnoria_user_id` > 0 indicates that this is a player unit.
+All units, including players. `limnoria_user_id` > 0 indicates that this is a player unit. `combat_status` indicates whether the unit is friendly or hostile.
+
 ```
 CREATE TABLE spiffyrpg_units(
                           id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -7,17 +8,8 @@ CREATE TABLE spiffyrpg_units(
                           experience INT,
                           limnoria_user_id INT,
                           unit_type_id INT, 
+                          combat_status TEXT,
                           created_at TIMESTAMP);
-```
-
-## spiffyrpg_unit_status
-Represents initial unit status. This table controls whether an NPC is hostile, friendly, passive
-
-```
-CREATE TABLE spiffyrpg_unit_status(
-                          id INTEGER PRIMARY KEY AUTOINCREMENT,
-                          unit_id INT,
-                          status TEXT);
 ```
 
 ## spiffyrpg_unit_types
