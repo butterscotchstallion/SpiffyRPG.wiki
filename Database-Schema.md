@@ -138,3 +138,13 @@ CREATE TABLE spiffyrpg_dungeon_units(
                           level INT,
                           created_at TIMESTAMP); 
 ```
+
+## spiffyrpg_dungeon_boss_units
+Permanent boss units within a specific dungeon
+
+```
+CREATE TABLE spiffyrpg_dungeon_boss_units(
+                          id INTEGER PRIMARY KEY AUTOINCREMENT,
+                          unit_id INT,
+                          dungeon_id INT); 
+```
