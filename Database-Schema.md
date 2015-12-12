@@ -86,6 +86,8 @@ CREATE TABLE spiffyrpg_items(
                           equipment_slot TEXT,
                           is_permanent VARCHAR(1),
                           unit_type_id INT,
+                          can_use INT DEFAULT 0,
+                          charges INT DEFAULT 1,
                           created_at TIMESTAMP);
 ```
 
