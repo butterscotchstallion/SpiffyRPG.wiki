@@ -17,22 +17,19 @@ SpiffyRPG is a [MUD](https://en.wikipedia.org/wiki/MUD) that takes place on [IRC
 
 ## Basic Commands
 
-### !class
+### .class
 - Select your class. You must select your class before you can participate in the game.
 
-### !i
-- Show information about yourself or someone else
+### .i
+- Inspect something in the dungeon
 
-### !look
+### .look
 - Look around the dungeon for monsters. Each monster has a unique name that you can target using the next command.
 
-### ![rock|paper|scissors|lizard|spock] <target>
-- Attack a monster in the dungeon using the specified weapon type. As a player, you start with a `rock`. [Read more about the Battle System](https://github.com/butterscotchstallion/SpiffyRPG/wiki/Battle-System)
+### .[rock|paper|scissors|lizard|spock] <target>
+- Attack something in the dungeon using the specified weapon type. As a player, you start with a `rock`. [Read more about the Battle System](https://github.com/butterscotchstallion/SpiffyRPG/wiki/Battle-System)
 
-### !inspect [unit]
-- Shows information about a unit. 
-
-### !seance
+### .seance
 - Attempt to communicate with the dead
 
 # Tips and Tricks
